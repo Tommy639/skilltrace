@@ -1,0 +1,9 @@
+{"type":"summary","summary":"Add a dry-run flag"}
+{"type":"user","sessionId":"claude-1","timestamp":"2026-12-02T10:00:00Z","message":{"role":"user","content":"Add a --dry-run flag to the CLI and test it"}}
+{"type":"assistant","sessionId":"claude-1","timestamp":"2026-12-02T10:00:05Z","message":{"role":"assistant","content":[{"type":"text","text":"I will inspect the CLI."},{"type":"tool_use","id":"t1","name":"read","input":{"file_path":"/root/demo/bin/cli.mjs"}}]}}
+{"type":"user","sessionId":"claude-1","timestamp":"2026-12-02T10:00:06Z","message":{"role":"user","content":[{"type":"tool_result","tool_use_id":"t1","content":"file body","is_error":false}]}}
+{"type":"assistant","sessionId":"claude-1","timestamp":"2026-12-02T10:00:07Z","message":{"role":"assistant","content":[{"type":"tool_use","id":"t2","name":"edit","input":{"file_path":"/root/demo/bin/cli.mjs","old_string":"a","new_string":"b"}}]}}
+{"type":"user","sessionId":"claude-1","timestamp":"2026-12-02T10:00:08Z","message":{"role":"user","content":[{"type":"tool_result","tool_use_id":"t2","content":"ok","is_error":false}]}}
+{"type":"assistant","sessionId":"claude-1","timestamp":"2026-12-02T10:00:09Z","message":{"role":"assistant","content":[{"type":"tool_use","id":"t3","name":"bash","input":{"command":"npm test"}}]}}
+{"type":"user","sessionId":"claude-1","timestamp":"2026-12-02T10:00:12Z","message":{"role":"user","content":[{"type":"tool_result","tool_use_id":"t3","content":"pass","is_error":false}]}}
+{"type":"assistant","sessionId":"claude-1","timestamp":"2026-12-02T10:00:13Z","message":{"role":"assistant","content":[{"type":"text","text":"Added and tested."}]}}

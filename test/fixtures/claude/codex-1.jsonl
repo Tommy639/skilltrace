@@ -1,0 +1,5 @@
+{"timestamp":"2026-12-03T09:00:00Z","type":"session_meta","payload":{"id":"codex-1"}}
+{"timestamp":"2026-12-03T09:00:02Z","type":"response_item","payload":{"type":"message","role":"user","content":[{"type":"input_text","text":"List files and count tests"}]}}
+{"timestamp":"2026-12-03T09:00:03Z","type":"response_item","payload":{"type":"function_call","name":"bash","arguments":"{\"command\":\"ls\"}","call_id":"x1"}}
+{"timestamp":"2026-12-03T09:00:04Z","type":"response_item","payload":{"type":"function_call_output","call_id":"x1","output":"README.md\npackage.json"}}
+{"timestamp":"2026-12-03T09:00:05Z","type":"response_item","payload":{"type":"message","role":"assistant","content":[{"type":"output_text","text":"Two files."}]}}

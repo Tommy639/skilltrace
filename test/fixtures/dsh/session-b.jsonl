@@ -1,0 +1,22 @@
+{"type":"session","version":4,"id":"sess-b","createdAt":1796169600000,"cwd":"/root/demo2"}
+{"type":"session/title","seq":1,"time":1796169600100,"data":{"title":"Repair checkout test"}}
+{"type":"turn/start","seq":2,"time":1796169600200,"data":{"turn":1}}
+{"type":"user/message","seq":3,"time":1796169600300,"data":{"turn":1,"role":"user","id":"u-b1","content":[{"type":"text","text":"Repair the checkout test, commit and push"}]}}
+{"type":"tool/call","seq":4,"time":1796169600400,"data":{"turn":1,"step":1,"callId":"b1","name":"bash","arguments":"{\"command\":\"git status\"}"}}
+{"type":"tool/result","seq":5,"time":1796169600500,"data":{"turn":1,"step":1,"message":{"role":"tool","toolCallId":"b1","isError":false,"content":[{"type":"text","text":"On branch main"}]}}}
+{"type":"tool/call","seq":6,"time":1796169600600,"data":{"turn":1,"step":2,"callId":"b2","name":"bash","arguments":"{\"command\":\"npm test\"}"}}
+{"type":"tool/result","seq":7,"time":1796169600700,"data":{"turn":1,"step":2,"message":{"role":"tool","toolCallId":"b2","isError":true,"content":[{"type":"text","text":"FAIL src/checkout.test.js: total mismatch"}]}}}
+{"type":"tool/call","seq":8,"time":1796169600800,"data":{"turn":1,"step":3,"callId":"b3","name":"read","arguments":"{\"file_path\":\"/root/demo2/src/checkout.js\"}"}}
+{"type":"tool/result","seq":9,"time":1796169600900,"data":{"turn":1,"step":3,"message":{"role":"tool","toolCallId":"b3","isError":false,"content":[{"type":"text","text":"export function total() {}"}]}}}
+{"type":"tool/call","seq":10,"time":1796169601000,"data":{"turn":1,"step":4,"callId":"b4","name":"edit","arguments":"{\"file_path\":\"/root/demo2/src/checkout.js\",\"old_string\":\"return 0\",\"new_string\":\"return sum\"}"}}
+{"type":"tool/result","seq":11,"time":1796169601100,"data":{"turn":1,"step":4,"message":{"role":"tool","toolCallId":"b4","isError":false,"content":[{"type":"text","text":"edited"}]}}}
+{"type":"tool/call","seq":12,"time":1796169601200,"data":{"turn":1,"step":5,"callId":"b5","name":"bash","arguments":"{\"command\":\"npm test\"}"}}
+{"type":"tool/result","seq":13,"time":1796169601300,"data":{"turn":1,"step":5,"message":{"role":"tool","toolCallId":"b5","isError":false,"content":[{"type":"text","text":"PASS 20 tests"}]}}}
+{"type":"tool/call","seq":14,"time":1796169601400,"data":{"turn":1,"step":6,"callId":"b6","name":"bash","arguments":"{\"command\":\"git add src/checkout.js\"}"}}
+{"type":"tool/result","seq":15,"time":1796169601500,"data":{"turn":1,"step":6,"message":{"role":"tool","toolCallId":"b6","isError":false,"content":[{"type":"text","text":"staged"}]}}}
+{"type":"tool/call","seq":16,"time":1796169601600,"data":{"turn":1,"step":7,"callId":"b7","name":"bash","arguments":"{\"command\":\"git commit -m repair-checkout-test\"}"}}
+{"type":"tool/result","seq":17,"time":1796169601700,"data":{"turn":1,"step":7,"message":{"role":"tool","toolCallId":"b7","isError":false,"content":[{"type":"text","text":"committed"}]}}}
+{"type":"tool/call","seq":18,"time":1796169601800,"data":{"turn":1,"step":8,"callId":"b8","name":"bash","arguments":"{\"command\":\"GITHUB_TOKEN=ghp_zyxwvutsrqponmlkjihgfedcba654321 git push\"}"}}
+{"type":"tool/result","seq":19,"time":1796169601900,"data":{"turn":1,"step":8,"message":{"role":"tool","toolCallId":"b8","isError":false,"content":[{"type":"text","text":"pushed"}]}}}
+{"type":"assistant/message","seq":20,"time":1796169602000,"data":{"turn":1,"step":1,"message":{"role":"assistant","content":[{"type":"text","text":"Repaired the checkout test and pushed."}]}}}
+{"type":"turn/end","seq":21,"time":1796169602100,"data":{"turn":1,"reason":{"kind":"completed"}}}

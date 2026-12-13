@@ -1,0 +1,20 @@
+{
+  "name": "skilltrace",
+  "version": "0.1.0",
+  "description": "Mine agent session logs into reviewed SKILL.md drafts, with evidence and redaction.",
+  "type": "module",
+  "bin": { "skilltrace": "bin/skilltrace.mjs" },
+  "exports": { ".": "./src/index.mjs" },
+  "files": ["bin", "src", "skills", "README.md", "README.zh-CN.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test",
+    "scan": "node bin/skilltrace.mjs scan test/fixtures --no-color"
+  },
+  "keywords": ["agent-skills", "skills", "transcripts", "claude-code", "codex", "dsh", "mining", "privacy", "skill-md"],
+  "engines": { "node": ">=20" },
+  "author": "Tommy639",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/Tommy639/skilltrace.git" },
+  "homepage": "https://github.com/Tommy639/skilltrace#readme",
+  "bugs": { "url": "https://github.com/Tommy639/skilltrace/issues" }
+}
